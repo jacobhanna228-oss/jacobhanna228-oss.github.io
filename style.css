@@ -137,5 +137,12 @@ form .actions { margin: var(--s5) 0 0; }
 
 /* ---------- Footer ---------- */
 #footer { background: var(--wash); color: var(--muted); font-size: var(--size-s); }
-#footer .container { padding-block: var(--s6); }
+#footer .container { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s5); padding-block: var(--s6); }
 #footer p { margin: 0; }
+
+/* ---------- Notices page: one column of running text, no sidebar ---------- */
+body.plain { display: block; }
+.prose > * { max-width: var(--measure); }
+.prose h1 { font-size: var(--size-xxl); }
+.prose h2 { margin-top: var(--s7); font-size: var(--size-xl); }
+.prose h3 { margin: var(--s5) 0 var(--s2); font-size: var(--size-l); }
